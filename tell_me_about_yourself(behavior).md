@@ -2,7 +2,7 @@
 status: done
 ---
 
-# Behavior #
+# Tell me about your self (behavior) #
 
 My name is Cichan. Besides programming I'm interested in history, fencing,
 sport climbing, `Lego` and a lot of other things.
