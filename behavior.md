@@ -1,3 +1,7 @@
+---
+status: done
+---
+
 # Behavior #
 
 My name is Cichan. Besides programming I'm interested in history, fencing,
